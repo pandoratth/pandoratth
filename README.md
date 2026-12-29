@@ -79,7 +79,7 @@ Features:
 
 ## 📫 Contact Me
 
-📧 Email: **tomashailemariam23@gmail.com**  
+📧 Email: **thomashailemariam23@gmail.com**  
 💻 GitHub: https://github.com/pandoratth
 <!--
 **pandoratth/pandoratth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
